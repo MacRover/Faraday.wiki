@@ -59,6 +59,10 @@ You can then access the exported from the tools tab > Export as URDF>
 
 When you open the exporter tool, you can see links on the sidebar. Give your link a name, such as `chassis` or `front_right_wheel`. Select all the components that should be part of your link in the assembly view(blue means its selected). For example if my link is the chassis, I would select all the components that should be part of the chassis link, this will be considered as one object. You can select screws, spacers, bolts, etc to be part of the link you are working with. The example below the chassis being selected as a link.
 
+[[https://github.com/MacRover/Rover/blob/master/assets/images/chassis_selected.png]]
+
+
+
 
 Then you can add child links to the link. The hierarchy is based of how you want the connections to be. For example, the right wheel will be the child of the right suspension, and the right suspension will be the child of the chassis.
 
