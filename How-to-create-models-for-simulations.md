@@ -62,10 +62,8 @@ When you open the exporter tool, you can see links on the sidebar. Give your lin
 [[https://github.com/MacRover/Rover/blob/master/assets/images/chassis_selected.png]]
 
 
+Then you can add child links to the link. The hierarchy is based of how you want the connections to be. For example, the right wheel will be the child of the right suspension, and the right suspension will be the child of the chassis. For example, this is the current hierarchy for the rover:
 
-
-Then you can add child links to the link. The hierarchy is based of how you want the connections to be. For example, the right wheel will be the child of the right suspension, and the right suspension will be the child of the chassis.
-
-
+[[https://github.com/MacRover/Rover/blob/master/assets/images/SW_hierarchy.png]]
 
 
