@@ -57,7 +57,7 @@ You can then access the exported from the tools tab > Export as URDF>
 
 ### 1. Add the links
 
-When you open the exporter tool, you can see links on the sidebar. Give your link a name, such as `chassis` or `front_right_wheel`. Select all the components that should be part of your link in the assembly view(blue means its selected). For example if my link is the chassis, I would select all the components that should be part of the chassis link, this will be considered as one object. You can select screws, spacers, bolts, etc to be part of the link you are working with. The example below the chassis being selected as a link.
+When you open the exporter tool, you can see links on the sidebar. Give your link a name, such as `chassis` or `front_right_wheel`. Select all the components that should be part of your link in the assembly view(blue means its selected). For example if my link is the chassis, I would select all the components that should be part of the chassis link, this will be considered as one object. You can select screws, spacers, bolts, etc to be part of the link you are working with. The example below the chassis being selected as a link. Name the joints accordingly too, joints name can usually be the component being joined and a suffix of joint at the end for example `front_right_suspension_joint`. The other properties can be left as default.
 
 [[https://github.com/MacRover/Rover/blob/master/assets/images/chassis_selected.png]]
 
@@ -66,4 +66,31 @@ Then you can add child links to the link. The hierarchy is based of how you want
 
 [[https://github.com/MacRover/Rover/blob/master/assets/images/SW_hierarchy.png]]
 
+### 2. Align the references points properly
+
+Once you are done adding all the links, click preview and export which will then create the URDF references(this may take a while). Close the popup window as we are not describing the joints yet. This is because the URDF references points the plugin creates are not at the proper location we want them to be. We should first align these points properly to be on the joints, then we can export it again.
+
+### 3. Choosing the joints
+
+Open the popup window for the joints by clicking preview and export again. Make sure you understand the different types of joints from [here](http://wiki.ros.org/urdf/XML/joint). The important properties are the axis the joint acts against, limits, effort and velocity. Fill those in accordingly, you can play around with these values later after you test the model in RVIZ.
+
+### 4. Inspecting the URDF model in RVIZ
+
+Once you are done exporting the URDF folder, copy it to linux or wherever you run ROS from. The exported package already has a launch file for RVIZ display and for Gazebo. For starters, we should just inspect the model in the RVIZ and check if the joints are working properly. Launch display.launch from the package using:
+```
+roslaunch Package_Name display.launch
+```
+If you have problems with ROS not finding the launch file, make sure you run a `catkin_make` or `catkin_build` Package_Name so that the launch files are able to be found. Re-open your terminal to uses updated catkin workspace too.
+
+Once RVIZ has been launched, you will notice it is currently not displaying any topics, you have to add a new topic which is called Robot Model which should then display the model. Make sure the correct frame is selected in the model.
+
+You can then play around with the joint values using the other popup window.
+
+### 5. Opening the model in Gazebo
+
+You can use the the other launch file in the package to run the Gazebo simulation. The command is:
+```
+roslaunch Package_Name gazebo.launch
+```
+Of course, this is not that useful as there is not other control software trying to interact with the model. To enble that, you need to use Gazebo plugins and your own controller.
 
