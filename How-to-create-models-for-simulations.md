@@ -49,11 +49,15 @@ Then you can have joints such as this one between the chassis and the wheel:
 ```
 More information on what properties to use for joints can be found [here](http://wiki.ros.org/urdf/XML/joint)
 
+## SolidWorks to URDF plugin video
+
+You can also watch [this video](https://youtu.be/xk8eRorpCC8) which shows on how to use the plugin if you don't want to read this.
+
 ## SolidWorks to URDF plugin
 
 Although you can manually create each links and joints, using the SW2URDF plugin does all that for that using the properties you describe in SW. First make sure you have SW and the plugin is installed from [here](http://wiki.ros.org/sw_urdf_exporter).
 
-You can also watch [this video](https://youtu.be/xk8eRorpCC8) which shows on how to use the plugin if you don't want to read this.
+
 
 You can then access the exported from the tools tab > Export as URDF>
 
