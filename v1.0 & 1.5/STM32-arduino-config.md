@@ -14,11 +14,11 @@
 
    a. Select Tools > Board > STM32 Board Groups > Generic STM32F1 Series
 
-   ![](/images/2023-01-27_10-19-49_javaw.png)
+   [[/images/2023-01-27_10-19-49_javaw.png]]
 
    b. Configure the rest of the Tools parameters to match the screenshot below. If you are using the blackpill, change the "Board part number" to "BlackPill F103C8".
 
-   ![](/images/2023-01-27_10-21-23_javaw.png)
+   [[/images/2023-01-27_10-21-23_javaw.png]]
 
 6. Wire up the STLink to the STM32. Ensure that your wiring is correct, as **incorrect wiring can destroy the device**. Also, make sure only one power source is connected to the STM32 at a time.
 
