@@ -12,7 +12,7 @@
    2. On "IP Assignment" click "Edit"
    3. Change from "Automatic (DHCP)" to "Manual" and enable IPv4. Change the IP fields to the following:
 
-   ![](../images/2023-01-29_15-01-08_ApplicationFrameHost.png)
+   ![](/images/2023-01-29_15-01-08_ApplicationFrameHost.png)
 
    ### Mac
 
