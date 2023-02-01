@@ -42,7 +42,7 @@
 
 ## After Login
 
-- After login, run `./roverPrestart.bash` and wait for the script to complete. This will automatically initialize `roscore` and `rosserial`. The rover is now ready for use.
+- After login, run `./rover_prestart.bash` and wait for the script to complete. This will automatically initialize `roscore` and `rosserial`. The rover is now ready for use.
 
 ### Troubleshooting
 
