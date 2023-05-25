@@ -33,3 +33,31 @@ You should make the following adjustments
 - Uncomment the line `#compress` to enable log compression with gzip
 
 - Add `maxsize 100M` to the bottom of the file. This will rotate logs when they reach a size >=100 MB. Note that this will trigger even if the logrotate interval has not yet occurred (ie. it will run every time the log is too large, not just daily)
+
+### Setting parameters for kern.log and syslog
+
+Open the logrotate conf file for syslog & kern.log
+
+```
+sudo nano /etc/logrotate.d/rsyslog
+```
+
+In the `/var/log/syslog` and `/var/log/kern.log` blocks, add a maxsize line to limit the log sizes
+
+```
+/var/log/syslog
+{
+    ...
+    maxsize 100M
+    ...
+}
+
+...
+/var/log/kern.log
+...
+{
+    ...
+    maxsize 100M
+    ...
+}
+```
